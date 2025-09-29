@@ -1,0 +1,30 @@
+to run this project:
+in vs code new terminal for each
+
+
+1.backend 
+
+cd backend
+npm run dev
+
+
+2.timetable-engine
+
+cd timetable-engine
+venv\Scripts\activate
+python src/main.py
+
+
+3.frontend
+cd frontend
+npm start
+
+
+
+
+
+
+
+
+
+
